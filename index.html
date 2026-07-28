@@ -3,43 +3,147 @@
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>Bella Shinta</title>
+  <title>Bella Shinta | Personal Portfolio</title>
+
   <style>
-    body{
-      font-family:Arial,sans-serif;
-      background:#f8f3ee;
-      display:flex;
-      justify-content:center;
-      align-items:center;
-      height:100vh;
+    *{
       margin:0;
+      padding:0;
+      box-sizing:border-box;
     }
-    .card{
-      background:white;
-      padding:40px;
-      border-radius:20px;
+
+    body{
+      font-family: Arial, sans-serif;
+      background:#f8f3ee;
+      color:#444;
+      line-height:1.6;
+    }
+
+    header{
+      background:linear-gradient(135deg,#ebcfd3,#f8f3ee);
       text-align:center;
-      box-shadow:0 8px 20px rgba(0,0,0,.1);
+      padding:80px 20px;
     }
-    h1{color:#8a5c61;}
-    a{
-      display:inline-block;
-      margin-top:20px;
-      padding:10px 20px;
+
+    header h1{
+      font-size:42px;
+      color:#8a5c61;
+      margin-bottom:10px;
+    }
+
+    header p{
+      font-size:18px;
+      color:#6b5b5b;
+    }
+
+    .container{
+      max-width:900px;
+      margin:auto;
+      padding:40px 20px;
+    }
+
+    .section{
+      background:white;
+      margin-bottom:25px;
+      padding:30px;
+      border-radius:20px;
+      box-shadow:0 5px 15px rgba(0,0,0,0.08);
+    }
+
+    h2{
+      color:#8a5c61;
+      margin-bottom:20px;
+    }
+
+    ul{
+      padding-left:20px;
+    }
+
+    .btn-group{
+      display:flex;
+      flex-wrap:wrap;
+      gap:12px;
+      margin-top:15px;
+    }
+
+    .btn{
+      text-decoration:none;
+      padding:12px 20px;
+      border-radius:30px;
       background:#c8a97e;
       color:white;
-      text-decoration:none;
-      border-radius:30px;
+      font-weight:bold;
+      transition:0.3s;
+    }
+
+    .btn:hover{
+      background:#b38d61;
+    }
+
+    footer{
+      text-align:center;
+      padding:30px;
+      color:#777;
     }
   </style>
 </head>
 <body>
-  <div class="card">
+
+  <header>
     <h1>Bella Shinta</h1>
-    <p>Registered Midwife • Quality Assurance Supervisor • Beauty & Lifestyle Creator</p>
-    <a href="https://instagram.com/bellashintass" target="_blank">
-      Instagram
-    </a>
+    <p>Quality Assurance Supervisor • Beauty & Lifestyle Creator</p>
+  </header>
+
+  <div class="container">
+
+    <div class="section">
+      <h2>✨ Tentang Saya</h2>
+      <p>
+        Halo, saya <strong>Bella Shinta</strong>. Saat ini saya bekerja sebagai
+        <strong>Quality Assurance Supervisor</strong> di bidang health insurance.
+        Saya juga merupakan lulusan <strong>DIV Kebidanan</strong> dan memiliki
+        ketertarikan pada dunia <strong>beauty, lifestyle, dan kesehatan</strong>.
+      </p>
+    </div>
+
+    <div class="section">
+      <h2>💼 Portofolio Karier</h2>
+      <ul>
+        <li><strong>Midwife & Clinic PIC</strong> (2020-2022)</li>
+        <li><strong>Health Claim Analyst</strong> – PT AdMedika (2022–2024)</li>
+        <li><strong>Health Claim Analyst</strong> – PT Asuransi Generali (2024–2025)</li>
+        <li><strong>Quality Assurance Supervisor</strong> – Global Excel Indonesia (2025–Sekarang)</li>
+      </ul>
+    </div>
+
+    <div class="section">
+      <h2>📱 Media Sosial</h2>
+      <div class="btn-group">
+        <a class="btn" href="https://instagram.com/bellashintass" target="_blank">Instagram</a>
+        <a class="btn" href="https://tiktok.com/@bevellavaa" target="_blank">TikTok</a>
+      </div>
+    </div>
+
+    <div class="section">
+      <h2>📞 Hubungi Saya</h2>
+      <p>
+        Jika ingin bekerja sama, konsultasi, atau kolaborasi konten, silakan hubungi saya melalui WhatsApp.
+      </p>
+
+      <div class="btn-group">
+        <a class="btn"
+           href="https://wa.me/6281234567890"
+           target="_blank">
+           WhatsApp Saya
+        </a>
+      </div>
+    </div>
+
   </div>
+
+  <footer>
+    Made with ♡ by Bella Shinta
+  </footer>
+
 </body>
 </html>
